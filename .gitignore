@@ -1,0 +1,60 @@
+# Root .gitignore for fullstackproject
+
+# Node modules
+/node_modules
+/client/node_modules
+/server/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+/dist
+/out-tsc
+/bazel-out
+/client/dist
+/server/dist
+/server/build
+
+# Environment files
+.env
+.env.*
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Misc
+coverage
+.cache
+.sass-cache
+connect.lock
+
+# Angular
+/client/.angular/cache
+
+# Temporary files
+npm-debug.log*
+logs
+*.log
+
+# System files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.history/*
